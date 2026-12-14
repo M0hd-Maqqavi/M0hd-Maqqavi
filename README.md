@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mmaqqavi/"><img src="https://img.shields.io/badge/LinkedIn-mmaqqavi-0A66C2?style=for-the-badge" alt="LinkedIn: mmaqqavi"/></a>
+  <a href="https://orcid.org/0009-0005-2442-374X"><img src="https://img.shields.io/badge/ORCID-0009--0005--2442--374X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID iD: 0009-0005-2442-374X"/></a>
   <a href="https://teamqchain.github.io"><img src="https://img.shields.io/badge/QChain-teamqchain.github.io-1F3A5F?style=for-the-badge&logo=githubpages&logoColor=white" alt="QChain website"/></a>
   <a href="https://doi.org/10.1109/DeSE63988.2024.10912028"><img src="https://img.shields.io/badge/IEEE-DeSE%202024%20paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE DeSE 2024 paper"/></a>
 </p>
@@ -25,14 +26,15 @@
 | Project | What it does | My part | Built with | Code |
 |---|---|---|---|---|
 | **QChain**<br/>Jan–Dec 2026 | Verifiable credentials secured end to end by NIST post-quantum cryptography: ML-DSA-44 identities and ML-KEM-768-encrypted credentials on IPFS | Project lead of a 4-member team; Go backend, CD pipeline, PQC benchmarking | Go, Hyperledger Fabric, liboqs, IPFS, Docker | [Website](https://teamqchain.github.io) · code private until publication |
+| **CSAW 2026 QSec**<br/>Nov 2026 | Quantum security challenge at NYU Abu Dhabi, **2nd place in MENA**: execution integrity, quantum trojans, adversarial examples on QNNs and QCNNs, and federated-learning attacks | Team of 4; worked on all four challenges | Qiskit, OpenQASM, Python | [QEIC](https://github.com/ManilLaro/csaw-qeic-2026-group-7) · [QTC](https://github.com/nihvp/csaw-qtc-2026-group-07) · [QAML](https://github.com/nihvp/csaw-qaml-2026-group-07) · [QFLARE](https://github.com/mohammed-ah-14/CSAW26-QFLARE-group-07) |
 | **GulfOilGuard-AI**<br/>Nov 2026 | Oil-spill detection, 24-hour drift prediction and cleanup routing for the Ericsson Sustainability Challenge | Owned the drift-simulation stage in a 9-member team | Python, OpenDrift, NumPy | [Repo](https://github.com/OmarFarouq3/GulfOilGuard-AI) |
-| **CSAW 2026 QSec**<br/>Nov 2026 | Quantum security challenge at NYU Abu Dhabi: **2nd place, MENA** | Team of 4 across four challenges | Qiskit, OpenQASM, Python | [QEIC repo](https://github.com/ManilLaro/csaw-qeic-2026-group-7) |
+| **ROSHNI**<br/>Mar–May 2026 | A programming language with Urdu keywords in Roman or Urdu script, with its lexer, parser and interpreter built from scratch | Led the language design in a 3-member team: chose the Urdu keywords and terminology and shaped its first version | Racket | [Repo](https://github.com/mohammed-ah-14/roshni-lang) |
 | **RoutIQ**<br/>Apr 2026 | Reinforcement-learning hyper-heuristic for vehicle routing; GECCO 2026 ML4VRP competition abstract | Framed solver control as an MDP; PPO agent steering Hybrid Genetic Search | PyTorch, Gymnasium, FastAPI | [Repo](https://github.com/Karam-Kreidli/CVRP) |
 | **Drone IoT Monitor**<br/>Mar 2026 | Secure CoAP telemetry and control for a DJI Tello, with AES-128 mutual authentication, live video and alerts | Design and implementation | Python, aiocoap, Flask | [Repo](https://github.com/M0hd-Maqqavi/drone_iot) |
 | **Coffee Ripeness Classification**<br/>Nov 2025 | Random Forest vs SVM vs CNN on 3,457 drone images; the SVM won on ripe-class recall | Wrote the analysis notebook | scikit-learn, TensorFlow, OpenCV | [Repo](https://github.com/nihvp/coffee-plant-ripeness-detector) |
 | **Khadar**<br/>Sep–Nov 2025 | AI urban-farming app; poster at UAEU's Universities Challenge 2025 | CEO of a 7-member team; built the ML layer (CNN disease classifier, Random Forest yield predictor) behind Flask APIs | scikit-learn, Flask, MySQL, Expo | [App](https://github.com/amxr21/Khadar-mobile-app) · [ML backend](https://github.com/A-Rahil/khadar-backend) |
 
-**Also:** QChain on AWS, a multi-AZ re-architecture with ECS Fargate, RDS and CloudFormation · a clinic database performance study in which indexing made lookups up to 642× faster · contributor to [ROSHNI](https://github.com/mohammed-ah-14/roshni-lang), a programming language with Urdu keywords
+**Also:** QChain on AWS, a multi-AZ re-architecture with ECS Fargate, RDS and CloudFormation · a clinic database performance study in which indexing made lookups up to 642× faster
 
 ## Research
 
