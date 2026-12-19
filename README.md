@@ -25,7 +25,7 @@
 
 | Project | What it does | My part | Built with | Code |
 |---|---|---|---|---|
-| **QChain**<br/>Jan–Dec 2026 | Verifiable credentials secured end to end by NIST post-quantum cryptography: ML-DSA-44 identities and ML-KEM-768-encrypted credentials on IPFS | Project lead of a 4-member team; Go backend, CD pipeline, PQC benchmarking | Go, Hyperledger Fabric, liboqs, IPFS, Docker | [Website](https://teamqchain.github.io) · code private until publication |
+| **QChain**<br/>Jan–Dec 2026 | Verifiable credentials secured end to end by NIST post-quantum cryptography: ML-DSA-44 identities and ML-KEM-768-encrypted credentials on IPFS | Project lead of a 4-member team; Go backend, CD pipeline, PQC benchmarking | Go, Hyperledger Fabric, liboqs, IPFS, Docker | [Website](https://teamqchain.github.io) · [All QChain repositories](#qchain-repositories) |
 | **CSAW 2026 QSec**<br/>Nov 2026 | Quantum security challenge at NYU Abu Dhabi, **2nd place in MENA**: execution integrity, quantum trojans, adversarial examples on QNNs and QCNNs, and federated-learning attacks | Team of 4; worked on all four challenges | Qiskit, OpenQASM, Python | [QEIC](https://github.com/ManilLaro/csaw-qeic-2026-group-7) · [QTC](https://github.com/nihvp/csaw-qtc-2026-group-07) · [QAML](https://github.com/nihvp/csaw-qaml-2026-group-07) · [QFLARE](https://github.com/mohammed-ah-14/CSAW26-QFLARE-group-07) |
 | **GulfOilGuard-AI**<br/>Nov 2026 | Oil-spill detection, 24-hour drift prediction and cleanup routing for the Ericsson Sustainability Challenge | Owned the drift-simulation stage in a 9-member team | Python, OpenDrift, NumPy | [Repo](https://github.com/OmarFarouq3/GulfOilGuard-AI) |
 | **ROSHNI**<br/>Mar–May 2026 | A programming language with Urdu keywords in Roman or Urdu script, with its lexer, parser and interpreter built from scratch | Led the language design in a 3-member team: chose the Urdu keywords and terminology and shaped its first version | Racket | [Repo](https://github.com/mohammed-ah-14/roshni-lang) |
@@ -35,6 +35,21 @@
 | **Khadar**<br/>Sep–Nov 2025 | AI urban-farming app; poster at UAEU's Universities Challenge 2025 | CEO of a 7-member team; built the ML layer (CNN disease classifier, Random Forest yield predictor) behind Flask APIs | scikit-learn, Flask, MySQL, Expo | [App](https://github.com/amxr21/Khadar-mobile-app) · [ML backend](https://github.com/A-Rahil/khadar-backend) |
 
 **Also:** QChain on AWS, a multi-AZ re-architecture with ECS Fargate, RDS and CloudFormation · a clinic database performance study in which indexing made lookups up to 642× faster
+
+## QChain repositories
+
+The repositories I worked on as project lead. Only the website is public today; the rest open once the papers are published, so their links show a 404 until then.
+
+| Repository | What it holds | Opens |
+|---|---|---|
+| [teamqchain.github.io](https://github.com/teamqchain/teamqchain.github.io) | The project website | Public |
+| [qchain-backend](https://github.com/teamqchain/qchain-backend) | The Go API that issues, stores and verifies credentials signed with ML-DSA-44 and encrypted with ML-KEM-768, and the only component that talks to the Fabric network | After the conference decision |
+| [qchain-network](https://github.com/teamqchain/qchain-network) | The Hyperledger Fabric network with a pure post-quantum Membership Service Provider: every identity and TLS certificate uses ML-DSA-44 | After the conference decision |
+| [qchain-fabric](https://github.com/teamqchain/qchain-fabric) | QChain's build of Hyperledger Fabric | After the conference decision |
+| [qchain-fabric-ca](https://github.com/teamqchain/qchain-fabric-ca) | QChain's build of Fabric CA, the certificate authority | After the conference decision |
+| [qchain-fabric-lib-go](https://github.com/teamqchain/qchain-fabric-lib-go) | QChain's copy of the common Go libraries used by Fabric and Fabric CA | After the conference decision |
+| [qchain-kpi](https://github.com/teamqchain/qchain-kpi) | Benchmark harness for the journal study: 30 NIST post-quantum algorithms, 15 experiments, three machines | With the journal paper |
+| [qchain-fabric-performance](https://github.com/teamqchain/qchain-fabric-performance) | Performance study of Fabric with ECDSA versus ML-DSA-44 identities as load, peers and organisations grow | With the journal paper |
 
 ## Research
 
