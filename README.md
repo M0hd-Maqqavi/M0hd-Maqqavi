@@ -10,7 +10,6 @@
   <a href="https://www.linkedin.com/in/mmaqqavi/"><img src="https://img.shields.io/badge/LinkedIn-mmaqqavi-0A66C2?style=for-the-badge" alt="LinkedIn: mmaqqavi"/></a>
   <a href="https://orcid.org/0009-0005-2442-374X"><img src="https://img.shields.io/badge/ORCID-0009--0005--2442--374X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID iD: 0009-0005-2442-374X"/></a>
   <a href="https://teamqchain.github.io"><img src="https://img.shields.io/badge/QChain-teamqchain.github.io-1F3A5F?style=for-the-badge&logo=githubpages&logoColor=white" alt="QChain website"/></a>
-  <a href="https://doi.org/10.1109/DeSE63988.2024.10912028"><img src="https://img.shields.io/badge/IEEE-DeSE%202024%20paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE DeSE 2024 paper"/></a>
 </p>
 
 ## About me
