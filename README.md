@@ -38,18 +38,18 @@
 
 ## QChain repositories
 
-The repositories I worked on as project lead. Only the website is public today; the rest open once the papers are published, so their links show a 404 until then.
+The repositories of QChain, the post-quantum credential platform I lead.
 
-| Repository | What it holds | Opens |
-|---|---|---|
-| [teamqchain.github.io](https://github.com/teamqchain/teamqchain.github.io) | The project website | Public |
-| [qchain-backend](https://github.com/teamqchain/qchain-backend) | The Go API that issues, stores and verifies credentials signed with ML-DSA-44 and encrypted with ML-KEM-768, and the only component that talks to the Fabric network | After the conference decision |
-| [qchain-network](https://github.com/teamqchain/qchain-network) | The Hyperledger Fabric network with a pure post-quantum Membership Service Provider: every identity and TLS certificate uses ML-DSA-44 | After the conference decision |
-| [qchain-fabric](https://github.com/teamqchain/qchain-fabric) | QChain's build of Hyperledger Fabric | After the conference decision |
-| [qchain-fabric-ca](https://github.com/teamqchain/qchain-fabric-ca) | QChain's build of Fabric CA, the certificate authority | After the conference decision |
-| [qchain-fabric-lib-go](https://github.com/teamqchain/qchain-fabric-lib-go) | QChain's copy of the common Go libraries used by Fabric and Fabric CA | After the conference decision |
-| [qchain-kpi](https://github.com/teamqchain/qchain-kpi) | Benchmark harness for the journal study: 30 NIST post-quantum algorithms, 15 experiments, three machines | With the journal paper |
-| [qchain-fabric-performance](https://github.com/teamqchain/qchain-fabric-performance) | Performance study of Fabric with ECDSA versus ML-DSA-44 identities as load, peers and organisations grow | With the journal paper |
+| Repository | What it holds |
+|---|---|
+| [teamqchain.github.io](https://github.com/teamqchain/teamqchain.github.io) | The project website |
+| [qchain-backend](https://github.com/teamqchain/qchain-backend) | The Go API that issues, stores and verifies credentials signed with ML-DSA-44 and encrypted with ML-KEM-768, and the only component that talks to the Fabric network |
+| [qchain-network](https://github.com/teamqchain/qchain-network) | The Hyperledger Fabric network with a pure post-quantum Membership Service Provider: every identity and TLS certificate uses ML-DSA-44 |
+| [qchain-fabric](https://github.com/teamqchain/qchain-fabric) | QChain's build of Hyperledger Fabric |
+| [qchain-fabric-ca](https://github.com/teamqchain/qchain-fabric-ca) | QChain's build of Fabric CA, the certificate authority |
+| [qchain-fabric-lib-go](https://github.com/teamqchain/qchain-fabric-lib-go) | QChain's copy of the common Go libraries used by Fabric and Fabric CA |
+| [qchain-kpi](https://github.com/teamqchain/qchain-kpi) | Benchmark harness for the journal study: 30 NIST post-quantum algorithms, 15 experiments, three machines |
+| [qchain-fabric-performance](https://github.com/teamqchain/qchain-fabric-performance) | Performance study of Fabric with ECDSA versus ML-DSA-44 identities as load, peers and organisations grow |
 
 ## Research
 
