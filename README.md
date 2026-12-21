@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mmaqqavi/"><img src="https://img.shields.io/badge/LinkedIn-mmaqqavi-0A66C2?style=for-the-badge" alt="LinkedIn: mmaqqavi"/></a>
+  <a href="https://www.linkedin.com/in/mohammed-maqqavi/"><img src="https://img.shields.io/badge/LinkedIn-mohammed--maqqavi-0A66C2?style=for-the-badge" alt="LinkedIn: mohammed-maqqavi"/></a>
   <a href="https://orcid.org/0009-0005-2442-374X"><img src="https://img.shields.io/badge/ORCID-0009--0005--2442--374X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID iD: 0009-0005-2442-374X"/></a>
   <a href="https://teamqchain.github.io"><img src="https://img.shields.io/badge/QChain-teamqchain.github.io-1F3A5F?style=for-the-badge&logo=githubpages&logoColor=white" alt="QChain website"/></a>
 </p>
