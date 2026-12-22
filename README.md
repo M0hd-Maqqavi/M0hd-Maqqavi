@@ -7,14 +7,16 @@
 </p>
 
 <p align="center">
+  <a href="https://mohammed-maqqavi.github.io"><img src="https://img.shields.io/badge/Website-mohammed--maqqavi.github.io-4A7FB5?style=for-the-badge" alt="Website: mohammed-maqqavi.github.io"/></a>
   <a href="https://www.linkedin.com/in/mohammed-maqqavi/"><img src="https://img.shields.io/badge/LinkedIn-mohammed--maqqavi-0A66C2?style=for-the-badge" alt="LinkedIn: mohammed-maqqavi"/></a>
+  <br/>
   <a href="https://orcid.org/0009-0005-2442-374X"><img src="https://img.shields.io/badge/ORCID-0009--0005--2442--374X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID iD: 0009-0005-2442-374X"/></a>
   <a href="https://teamqchain.github.io"><img src="https://img.shields.io/badge/QChain-teamqchain.github.io-1F3A5F?style=for-the-badge&logo=githubpages&logoColor=white" alt="QChain website"/></a>
 </p>
 
 ## About me
 
-- Final-year **Computer Science** student at the **University of Sharjah** (GPA 4.00/4.00), graduating December 2026.
+- **Computer Science** graduate of the **University of Sharjah** (B.Sc., December 2026; GPA 4.00/4.00, **Highest Honors**).
 - **Undergraduate Research Assistant** in the OpenUAE Research & Development Group since January 2023: quantum key distribution, quantum machine learning and quantum radar.
 - **Project Lead of QChain**, a post-quantum verifiable-credential platform on Hyperledger Fabric, built in collaboration with the Dubai Electronic Security Center (DESC).
 - **Data Engineering Intern at PureCS** (a PureHealth company), July–August 2026: SQL lineage and metadata automation on SingleStore.
@@ -59,10 +61,11 @@ The repositories of QChain, the post-quantum credential platform I lead.
 ## Honours
 
 - 🥈 **2nd place**, Quantum Security Challenge (QSec), CSAW 2026 MENA, NYU Abu Dhabi
+- 🥈 **2nd place**, Senior Project Competition (QChain), ACS/IEEE AICCSA 2026
 - 🏆 **Youth Award for Scientific Research and Innovation** (QChain), University of Sharjah, 2026
 - ⚛️ **IBM Qiskit Fall Fest 2025**: winning achievement for completing the highest challenge
 - 💻 **University Programming Contest**, UoS: 2nd place in 2025 and 2024, 3rd place in 2023
-- 🎓 GPA 4.00/4.00 · Dean's List every semester since the College introduced it · Merit Scholarship
+- 🎓 GPA 4.00/4.00, **Highest Honors**, ranked first in the College of Computing and Informatics · Dean's List every semester since the College introduced it · Merit Scholarship (2022–2026)
 
 ## Tech stack
 
